@@ -18,7 +18,7 @@ Create or edit `.env` in the project root and `backend/` directory:
 PORT=3001
 
 # Gemini AI API Key
-GEMINI_API_KEY=AQ.Ab8RN6IVT8YZ_6ydzv7LaAbihAAvUZY7Alzd30kzA6_PAIMGzw
+GEMINI_API_KEY=
 ```
 
 ### 3. Installation
